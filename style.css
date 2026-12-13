@@ -1,0 +1,109 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e9bda7;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 400px;
+    background: #fff8ef;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(100, 55, 35, 0.18);
+    border: 1px solid #f1d5c2;
+}
+
+h1 {
+    text-align: center;
+    color: #743e2b;
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+p {
+    text-align: center;
+    color: #a77b67;
+    margin-bottom: 25px;
+}
+
+.input-box {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #d9a58b;
+    border-radius: 8px;
+    background: #fffdf9;
+    color: #56372b;
+    outline: none;
+}
+
+input::placeholder {
+    color: #b99b8b;
+}
+
+input:focus {
+    border-color: #b96848;
+}
+
+button {
+    padding: 11px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #b96848;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+#taskList {
+    list-style: none;
+}
+
+#taskList li {
+    background: #f4e5d7;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #603d30;
+}
+
+#taskList li span {
+    flex: 1;
+    word-break: break-word;
+}
+
+#taskList li button {
+    padding: 8px 11px;
+    font-size: 12px;
+}
+
+#taskList li .edit-btn {
+    background: #d49a45;
+}
+
+#taskList li .delete-btn {
+    background: #c75d58;
+}
